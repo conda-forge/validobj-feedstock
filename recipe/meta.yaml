@@ -1,17 +1,17 @@
 {% set name = "validobj" %}
-{% set version = "1.6" %}
+{% set version = "2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 75752f227358925d74cdd190849ea1d49a8236567e56cbf09c431bdb18faa8e0
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: c66690ed6ac8d115a9cd0c61eec6b809cbde21af8d8d68babcc0ed9e8b77c30d
 
 build:
   noarch: python
-  number: 1
+  number: 0
   script: flit install
 
 requirements:
